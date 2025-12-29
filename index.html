@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shoes</title>
+    <style>
+    body { 
+font-family: Arial, sans-serif; 
+margin: 0; 
+padding: 0; 
+background: rgb(3, 3, 3); 
+} 
+.hero {
+  height: 100vh;
+  background:
+    linear-gradient(to bottom, rgba(0,0,0,0.6), rgba(0,0,0,0.9)),
+    url('https://i.pinimg.com/736x/fa/25/27/fa2527a1209b35dedfacd585769e4d82.jpg')
+    center/cover no-repeat;
+  height: 400px;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding-top: 20px;
+}
+h1 { 
+text-align: center; 
+padding: 20px; 
+color: #f49e00; 
+} 
+.product-grid { 
+display: grid; 
+grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); 
+gap: 20px; 
+padding: 20px; 
+max-width: 1200px; 
+margin: auto;} 
+.float-menu a {
+    background-color: #e67e22;
+    color: black;
+    padding: 10px 15px;
+    margin: 5px;
+    text-decoration: none;}
+.product-card { 
+
+background:gray; 
+border: 1px solid #ddd; 
+border-radius: 10px; 
+padding: 15px; 
+text-align: center; 
+transition: transform 0.2s; 
+} 
+.product-card:hover { 
+ transform: scale(1.05); 
+box-shadow: 0 4px 12px rgba(50, 7, 240, 0.986); 
+} 
+.product-card img { 
+width: 100%; 
+height: 150px; 
+object-fit: cover; 
+border-radius: 8px; 
+} 
+
+.product-card p { 
+font-size: 14px; 
+color: #666; 
+} 
+.price { 
+font-size: 18px; 
+color: green; 
+font-weight: bold; 
+margin: 10px 0; 
+} 
+.container {
+        display: flex;
+        gap: 5px;
+        flex-direction: column-reverse;
+        background-color:black;
+        padding: 10px;
+        border: 1px solid #ccc;}
+.btn { 
+display: inline-block; 
+padding: 10px 15px; 
+margin-top: 10px; 
+background: #007bff; 
+color: #fff; 
+border: none; 
+border-radius: 5px; 
+cursor: pointer; 
+text-decoration: none; 
+}.btn:hover { 
+background: #ff0000; 
+} 
+footer {
+  background: radial-gradient(circle at top, rgba(201,162,77,0.15), transparent 60%);
+  border-top: 1px solid var(--border);
+  padding: 50px 0;
+  text-align: center;
+  font-size: 13px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.7);
+}
+ @media screen and (max-width: 600px) { 
+            .hero {
+                height:300px;
+            }
+            h1 {
+                font-size: 24px;
+                padding: 10px;
+            }
+            .product-grid {
+                grid-template-columns: 1fr; 
+                padding: 10px;
+            }
+            .product-card img { 
+                height: 200px; 
+            }
+            
+            marquee pre {
+                font-size: 14px !important;
+                white-space: pre-wrap; 
+            }
+            .float-menu a {
+                display: block;
+                margin: 10px 20px;
+            }}
+    </style> 
+</head>
+<body>
+    <section class="hero">
+  <center>
+    <h1><b><big><i><u>VISHWA EDITION</u></i></big></b></h1>
+    
+      </center>
+      <marquee scrollamount="35"><h1><font color="red"><big><b><i>Increase your drip with:</i><br><pre> <big><big><b><i>NIKE      PUMA      ADIDAS      ASICS</i></b></big></big></pre></b></big></font></h1></marquee>
+      </section>
+      <div class="product-grid"> 
+<div class="product-card"> 
+      <img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcS_tlERhy-jFkX0ZWKDkApkLaV71ScSkf168LbyJdLztXOHDqYN5bkJCbltm8Dh1-JOcYXIGFLM3G7-jeDVEcoWBn_vBJ0LG1B_yY7L0p8-uDE52sgQuPfA6mw" height="250" width="150">
+      <a href="nike.html" class="btn">Enter</a>
+      </div> 
+<div class="product-card"> 
+  <img src="https://wallpapers.com/images/featured/puma-1bn2f1fusw26uqnr.jpg" height="250">
+  <a href="puma.html" class="btn">Enter</a> 
+      </div>
+<div class="product-card"> 
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSW0e_n8bXOrncV_DNUCv0VjCjMWO905TDMWw&s" height="250">
+  <a href="adidas.html" class="btn">Enter</a>
+      </div>
+<div class="product-card"> 
+  <img src="https://images.financialexpressdigital.com/2025/05/asics.jpg?quality=100&w=440" alt="New Balance" height="250">
+   <a href="asics.html" class="btn">Enter</a> 
+   </div>
+      </div>
+      <br><br>
+      <div class="float-menu">
+     <center> <a href="feedback.html"><font color="black">Feedback</font></a>&nbsp;|&nbsp;
+      <a href="contact.html"><font color="black">Contact</font></a></center></div>
+      <br> <br>
+      <hr>
+      <footer>
+  © 2025 VISHWA EDITION • Dream of very Shoehead.
+</footer>
+    </body>
+    </html>

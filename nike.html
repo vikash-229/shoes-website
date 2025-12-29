@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+    body { 
+font-family: Arial, sans-serif; 
+margin: 0; 
+padding: 0; 
+background:white;
+} 
+h1 { 
+text-align: center; 
+padding: 20px; 
+color: #333; 
+} 
+.product-grid { 
+display: grid; 
+grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); 
+gap: 20px; 
+padding: 20px; 
+max-width: 1200px; 
+margin: auto;} 
+.product-card { 
+
+background: lightgray; 
+border: 1px solid #ddd; 
+border-radius: 10px; 
+padding: 15px; 
+text-align: center; 
+transition: transform 0.2s; 
+} 
+.product-card:hover { 
+transform: scale(1.05); 
+box-shadow: 0 4px 12px rgb(33, 9, 251); 
+} 
+.product-card img { 
+width: 100%; 
+height: 150px; 
+object-fit: cover; 
+border-radius: 8px; 
+} 
+.float-menu a {
+    float:center;
+    background-color: #e67e22;
+    color: black;
+    padding: 10px 15px;
+    margin: 5px;
+    text-decoration: none;}
+.product-card h3 { 
+margin: 15px 0 10px; 
+font-size: 20px; 
+color: #333; 
+} 
+.product-card p { 
+font-size: 14px; 
+color: #666; 
+} 
+.price { 
+font-size: 18px; 
+color: green; 
+font-weight: bold; 
+margin: 10px 0; 
+} 
+.btn { 
+display: inline-block; 
+padding: 10px 15px; 
+margin-top: 10px; 
+background: #007bff; 
+color: #fff; 
+border: none; 
+border-radius: 5px; 
+cursor: pointer; 
+text-decoration: none; 
+}.btn:hover { 
+background: #ff0000; 
+} 
+@media screen and (min-width: 1024px) {
+            .product-grid {
+                grid-template-columns: repeat(4, 1fr); 
+            }
+        }
+
+        
+        @media screen and (max-width: 1023px) and (min-width: 768px) {
+            .product-grid {
+                grid-template-columns: repeat(2, 1fr); 
+            }
+        }
+
+        /* PHONE (Small Screens) */
+        @media screen and (max-width: 767px) { 
+            h1 { font-size: 22px; }
+            
+            .product-grid { 
+                grid-template-columns: 1fr; /* 1 item per row */
+                padding: 10px;
+            }
+            
+            .product-card img { 
+                height: 250px; /* Larger images for better mobile viewing */
+            }
+
+            .float-menu a {
+                display: block; /* Stack buttons on mobile */
+                margin: 10px 20px;
+            }
+        }
+    </style> 
+</head>
+<body>
+    <div class="float-menu">
+        <center>
+    <h1 text align="center"><font color="black"><big><i>Nike Shoes</i></big></font></h1>
+    <br>
+    <a href="index.html">Home</a>
+    </div>
+    </center>
+    <br> <br>
+    <hr>
+    <h1 text align="center"> <i>JUST DO IT.</i></h1>
+<div class="product-grid"> 
+<div class="product-card"> 
+    <img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQORqCE2NNobtGJVl9AQQ_l5eHDVDYuzadRjjeJDQ502wTGPBMn-PYPaM5z5WoVu3MoVLGAHYs8m0qSSyha70nzGp7VnOEEu6Drk9UQMCF6iASn9XCgLF9EgUQ" alt="">
+    <h4>Nike Court Vision Low Next Nature Men's Shoes Size 8.5 (White)</h4>
+    <p>Size-6,7,8,9,10,11</p>
+    <div class="price">₹4995</div> 
+    <a href="#" class="btn">Buy Now</a>
+    </div>
+<div class="product-card">
+    <img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSg7BfiD80Rc4MV7LnFl_6QpSgtbKy5W_hAP7PTLc5MOjCeW9EFUD4FQmXIdzK_pJkkGEul2jrWD72VfHGsS5NCPh2Q4nrFpAY0U8jg6FeCwlGgEzcOT7iZkA" alt="">
+    <h4>Nike Air Force 1 '07 Men's Shoes Size 10 (Black)</h4>
+    <p>Size-6,7,8,9,10,11</p>
+    <div class="price">₹9695</div> 
+<a href="#" class="btn">Buy Now</a> 
+</div>
+<div class="product-card">
+    <img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcTd9lu2UIBrUCoNVl7yQNv22tBkrpUE8aAoouRaB4OZWtESA1gFvtASd-DQvszaRqY7V4EqyKC-mgo-hc887ihDoE-ktwHPIlYuqDBX72pfOy9cy5EDjTXXHA" alt="">
+   
+    <h4>Nike Air Force 1 '07 Men's Shoe Size 11 (White)</h4>
+    <p>Size-6,7,8,9,10,11</p>
+    <div class="price">₹8195</div> 
+<a href="#" class="btn">Buy Now</a> 
+</div>
+<div class="product-card">
+    <img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQmPuuaspBNzFX-Kle2OYPFaQ_vFpFcDvNzNPfPq0M81Zh1V7FKBatU-Ezn_zIzp6l0eX0JlItJyO1Bdz3Izl1cVwPB10qD2RhC1jIOi3R1ZmTnzRrq6FJJfHw" alt="">
+
+    <h4>Nike Men's Uplift SC Shoes</h4>
+    <p>Size-6,7,8,9,10,11</p>
+    <div class="price">₹4495</div> 
+<a href="#" class="btn">Buy Now</a>
+</div>
+<div class="product-card">
+    <img src="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQXTsbzo3y8t5VvNMZkGgmytNUGxjXxA8iAHTD7sh2zftey0QZpGRD2nYeEnGUjNZZ5hThxtyVPmUkwAZ5oAJwvpKjTauh-QJdRoATga6kN_w77Gf3l1-9WFfc" alt="">
+    
+    <h4>Nike Alphafly 3 Men's Road Racing Shoes Size 13 (Red)</h4>
+    <p>Size-6,7,8,9,10,11</p>
+    <div class="price">₹22795</div> 
+<a href="#" class="btn">Buy Now</a> 
+</div>
+<div class="product-card">
+    <img src="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcSe-fm2vBSg6gQDcCkt6mPPhKHnVfJIqsSv0-pjrppSvn0oclm9J-bpcdUT1dr6mF6msrSHn5IE9EKvIKqxSq3wD4q4znUaHhWwZrRtiF-_G23f4u3iZMJQfg" alt="">
+   
+    <h4>Nike Men's Court Vision Mid Next Nature Shoes</h4>
+    <p>Size-6,7,8,9,10,11</p>
+    <div class="price">₹5995</div> 
+<a href="#" class="btn">Buy Now</a> 
+</div>
+<div class="product-card">
+    <img src="https://www.kicksmachine.com/cdn/shop/files/Nike-SB-Dunk-Low-Futura-Laboratories-Sunblush-Product_1389240f-8a53-432c-8ad2-f2c9ce705114.webp?v=1745063946&width=600" alt="">
+    
+    <h4>Nike Sb Dunk Low Futura Laboratories Sunblush (Friends And Family)</h4>
+    <p>Size-6,7,8,9,10,11</p>
+    <div class="price">₹765,499.00</div> 
+<a href="#" class="btn">Buy Now</a>  
+</div>
+<div class="product-card">
+    <img src="https://www.kicksmachine.com/cdn/shop/files/Air-Jordan-1-Retro-High-Dior-Product.webp?v=1762597184&width=600" alt="" height="250">
+   
+    <h4>Jordan 1 Retro High Dior</h4>
+    <p>Size-6,7,8,9,10,11</p>
+    <div class="price">₹1,486,999.00</div>
+<a href="#" class="btn">Buy Now</a> 
+</div>
+<div class="product-card">
+    <img src="https://dawntown.co.in/cdn/shop/files/ParraxDunkLowProSB_AbstractArt_1.webp?v=1759140100&width=1225 alt="" height="250">
+    
+    <h4>Air Jordan 1 Retro High OG 'Patent Bred</h4>
+    <p>Size-6,7,8,9,10,11</p>
+    <div class="price">₹24999</div> 
+<a href="#" class="btn">Buy Now</a> 
+</div>
+<div class="product-card">
+    <img src="https://www.kicksmachine.com/cdn/shop/files/Nike-SB-Dunk-Low-Travis-Scott-Product_ba47734f-3a06-4485-ab3d-52d381422945.webp?v=1745064689&width=600" alt="" height="250">
+   
+    <h4>Nike Sb Dunk Low Travis Scott</h4>
+    <p>Size-6,7,8,9,10,11</p>
+    <div class="price">₹1,747,499.00</div> 
+<a href="#" class="btn">Buy Now</a> 
+</div> 
+<div class="product-card">
+    <img src="https://www.kicksmachine.com/cdn/shop/files/Nike-SB-Dunk-Low-Grateful-Dead-Bears-Orange-Product_285ea157-c495-4b63-a089-e1d6bb86bbab.webp?v=1745063976&width=600" alt="" height="250">
+   
+    <h4>Nike Sb Dunk Low Grateful Dead Bears Orange</h4>
+    <p>Size-6,7,8,9,10,11</p>
+    <div class="price">₹1,085,999.00</div> 
+<a href="#" class="btn">Buy Now</a> 
+</div>
+<div class="product-card">
+    <img src="https://dawntown.co.in/cdn/shop/files/NikeSBxAirJordan4RetroPineGreen1.webp?v=1759062484&width=1225" alt="" height="250">
+   
+    <h4>Nike SB x Air Jordan 4 Retro "Pine Green"</h4>
+    <p>Size-6,7,8,9,10,11</p>
+    <div class="price">₹48,000.00</div> 
+<a href="#" class="btn">Buy Now</a>
+</div> 
+<div class="product-card">
+    <img src="https://dawntown.co.in/cdn/shop/files/jordan-4-retro-red-thunder-717707.webp?v=1749480199&width=1225" alt="" height="250">
+   
+    <h4>Jordan 4 Retro "Red Thunder"</h4>
+    <p>Size-6,7,8,9,10,11</p>
+    <div class="price">₹29,778.00</div> 
+<a href="#" class="btn">Buy Now</a>
+</div> 
+<div class="product-card">
+    <img src="https://www.kicksmachine.com/cdn/shop/files/Louis-Vuitton-Nike-Air-Force-1-Low-By-Virgil-Abloh-White-Red-Product.webp?v=1762597495&width=600" alt="" height="250">
+    
+    <h4>Nike Sb Dunk Low Grateful Dead Bears Red</h4>
+    <p>Size-6,7,8,9,10,11</p>
+    <div class="price">₹29,778.00</div> 
+<a href="#" class="btn">Buy Now</a>
+</div>
+<div class="product-card"> 
+    <img src="https://www.kicksmachine.com/cdn/shop/files/Nike-Air-Max-95-Lux-Supreme-Triple-Black-Product.webp?v=1762597800&width=600" alt="" height="250">
+   
+    <h4>Nike Air Max 95 Lux Supreme Triple Black</h4>
+    <p>Size-6,7,8,9,10,11</p>
+    <div class="price">₹2,489,999.00</div>
+<a href="#" class="btn">Buy Now</a> 
+</div>
+<div class="product-card">
+    <img src="https://www.kicksmachine.com/cdn/shop/files/Nike-SB-Dunk-Low-Ben-Jerrys-Chunky-Dunky-FF-Packaging-Product_896d2936-d06a-425f-850a-13152185130c.jpg?v=1734471064&width=600" alt="" height="250">
+    
+    <h4>Nike Sb Dunk Low Ben & Jerry'S Chunky Dunky (Special Box)</h4>
+    <p>Size-6,7,8,9,10,11</p>
+    <div class="price">₹437,499.00</div> 
+<a href="#" class="btn">Buy Now</a> 
+</div>
+<div class="product-card">
+    <img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQJUloBsSiRI2n4o1hcw02Kfv8V5JnC2HTcFq0d7tvFtcQxKRp3zfgxA_gDT72pUgKN41D2vuMIK5QMEx8e6YhB87LsS-vzLYo2mUVZgdXFFiRQgWL9YmKWYA" alt="" height="500">
+   
+    <h4>Nike Men's Cortez Leather SE Shoes</h4>
+    <p>Size-6,7,8,9,10,11</p>
+    <div class="price">₹9695</div> 
+<a href="#" class="btn">Buy Now</a> 
+</div>
+<div class="product-card">
+    <img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcRAAYFPfFABUJ5rM1Y8obiT3DiVpyB1AFL9HhOLPdb7Jxgx77zwKAXcoVluc7LEpJXK9S9NATtM_fCgVVBoTXBx7ggF3Y_vDIXQag3B8l0pXMu2kVjr-nw6xbw" alt="" height="250">
+   
+    <h4>Nike Air Max Plus 3 Men's Shoes</h4>
+    <p>Size-6,7,8,9,10,11</p>
+<div class="price">₹17500</div> 
+<a href="#" class="btn">Buy Now</a>
+</div>
+<div class="product-card">
+    <img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcTxjP-t4tlk-2zLuoRt5SdLeiXD3WeF5HMfeJfvrSUBUQjNjuWalulqcnnClljusKJs7ueAYlt1Lg6H_niQF5GEZyh5derWntA_2c_YyYgPq2efm2FJLjIp0g" alt="" height="250">
+   
+    <h4>Nike Air Max TL 2.5 Men's Shoes</h4>
+    <p>Size-6,7,8,9,10,11</p>
+    <div class="price">₹16499</div> 
+<a href="#" class="btn">Buy Now</a>
+</div>
+<div class="product-card"> 
+    <img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSqahn3B64wjKFg2kGlqCTz8FNipHt-F8ldLOPl0UgciZ6IMGl8QcO_nmhwxu9AbWEafej1WCmlPDqwIZ19zBBWV_3HWWdqa6a1oqLPutZn1tbvJcSrrHB1xw" alt="" height="250">
+   
+    <h4>Nike Men's Air Max SNDR SE</h4>
+    <p>Size-6,7,8,9,10,11</p>
+    <div class="price">₹20,000</div> 
+<a href="#" class="btn">Buy Now</a>
+</div>
+</div>
+</body>
+</html>

@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+    body { 
+font-family: Arial, sans-serif; 
+margin: 0; 
+padding: 0; 
+background:white; 
+} 
+h1 { 
+text-align: center; 
+padding: 20px; 
+color: #333; 
+} 
+.product-grid { 
+display: grid; 
+grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); 
+gap: 20px; 
+padding: 20px; 
+max-width: 1200px; 
+margin: auto;} 
+.product-card { 
+
+background: lightgray; 
+border: 1px solid #ddd; 
+border-radius: 10px; 
+padding: 15px; 
+text-align: center; 
+transition: transform 0.2s; 
+} 
+.product-card:hover { 
+transform: scale(1.05); 
+box-shadow: 0 4px 12px rgb(0, 8, 252); 
+} 
+.product-card img { 
+width: 100%; 
+height: 150px; 
+object-fit: cover; 
+border-radius: 8px; 
+} 
+.product-card h3 { 
+margin: 15px 0 10px; 
+font-size: 20px; 
+color: #333; 
+} 
+.float-menu a {
+    float:center;
+    background-color: #e67e22;
+    color: black;
+    padding: 10px 15px;
+    margin: 5px;
+    text-decoration: none;}
+.product-card p { 
+font-size: 14px; 
+color: #666; 
+} 
+.price { 
+font-size: 18px; 
+color: green; 
+font-weight: bold; 
+margin: 10px 0; 
+} 
+.btn { 
+display: inline-block; 
+padding: 10px 15px; 
+margin-top: 10px; 
+background: #007bff; 
+color: #fff; 
+border: none; 
+border-radius: 5px; 
+cursor: pointer; 
+text-decoration: none; 
+}.btn:hover { 
+background: #ff0000; 
+} 
+@media screen and (min-width: 1024px) {
+            .product-grid {
+                grid-template-columns: repeat(4, 1fr); 
+            }
+        }
+
+        
+        @media screen and (max-width: 1023px) and (min-width: 768px) {
+            .product-grid {
+                grid-template-columns: repeat(2, 1fr); 
+            }
+        }
+
+        /* PHONE (Small Screens) */
+        @media screen and (max-width: 767px) { 
+            h1 { font-size: 22px; }
+            
+            .product-grid { 
+                grid-template-columns: 1fr; /* 1 item per row */
+                padding: 10px;
+            }
+            
+            .product-card img { 
+                height: 250px; /* Larger images for better mobile viewing */
+            }
+
+            .float-menu a {
+                display: block; /* Stack buttons on mobile */
+                margin: 10px 20px;
+            }
+        }
+    </style> 
+</head>
+<body><div class="float-menu">
+    <center>
+        <h1 text align="center"><big><i>Adidas Shoes</i></big></h1>
+        <br>
+        <a href="index.html">Home</a>
+    </center>
+    </div>
+    <br> <br>
+    <hr>
+    <h1 text align="center"><i>You've Got This.</i></h1>
+    <div class="product-grid"> 
+<div class="product-card"> 
+    <img src="https://brand.assets.adidas.com/image/upload/f_auto,q_auto:best,fl_lossy/PAC_ORIGINALS_SHOES_PLP_IWP_TILE_CAMPUS_5e49714426.jpg" alt="">
+    <h4>Buy adidas Originals Shoes for Men Online in India | adidas IN</h4>
+    <p>Size-6,7,8,9,10,11</p>
+    <div class="price">15999</div> 
+<a href="#" class="btn">Buy Now</a> 
+</div> 
+<div class="product-card"> 
+    <img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQSLyR8i9NrB_2U9wse-VrOO6rs-LXW-i3OtbidmL7Q3aUvN2QoBK1XFWBKog5XQXuu1iQtf4TQ7DWWfsgEHm8xY7G47a5IVTm-BNSWJuJtGgieJdRZFV-OHA" alt="">
+    <h4>Adidas Adispree 5.0 M Running Shoes For Men</h4>
+    <p>Size-6,7,8,9,10,11</p>
+    <div class="price">₹20000</div> 
+<a href="#" class="btn">Buy Now</a> 
+</div> 
+<div class="product-card"> 
+    <img src="https://assets.adidas.com/images/w_600,f_auto,q_auto/911279a88b03440f984a7c22579d4e83_9366/IMPULSE_SYN_3.0_Shoes_Black_JJ5330_01_00_standard.jpg" alt="" height="200" width="300">
+    <h4>Adidas Adispree 5.0 M Running Shoes For Men</h4>
+    <p>Size-6,7,8,9,10,11</p>
+    <div class="price">₹45000</div> 
+<a href="#" class="btn">Buy Now</a> 
+</div> 
+<div class="product-card"> 
+    <img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcSP650czNItloxcogoGNdWZ5RCdN-Kf-BWBMzrHQZ7s7z_2jcC3D7usUbGybDI_f5y3urigKcRIhCGsouhUb9alStppbJj_TFJr6NMNDVn0COliaSMc086B" alt="">
+    <h4>adidas Vento XLG Deluxe Black BLACK / UK 5.5 Sneaker</h4>
+    <p>Size-6,7,8,9,10,11</p>
+    <div class="price">₹13599</div> 
+<a href="#" class="btn">Buy Now</a> 
+</div> 
+<div class="product-card"> 
+    <img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcSr_TT1zFDpDUaPJbqvYsEQ1gbR_8cWD66JEnaOPyADc4hh1py6PgRw2EVeQTRUOgjsmXA-riXJNsIYDO-WltqFB0KqRY52dg" alt="">
+    <h4>Adidas Men's Ultraboost 5 Trainers</h4>
+    <p>Size-6,7,8,9,10,11</p>
+    <div class="price">₹17999</div> 
+<a href="#" class="btn">Buy Now</a> 
+</div> 
+<div class="product-card"> 
+    <img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcR3Cdr-deumCz1vRYMO9Bey5z4fsnwlREbKDJ2O8U8g9RCG2VNh6fib70LaThcN7TuJDSZeGX7cjDjGfV9fgxdQwU1mBbaY_UW5SGKj5DWL-WMqr7zVJEN0VEk" alt="">
+    <h4>adidas XLG Runner Deluxe Beige WHITE / UK 6 Sneaker</h4>
+    <p>Size-6,7,8,9,10,11</p>
+    <div class="price">₹15959</div> 
+<a href="#" class="btn">Buy Now</a> 
+</div> 
+<div class="product-card"> 
+    <img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQqnM4ianCNRQjORmMstwR3OziqK4u5AIMYoQeJuW2D0y-QB3fzMPMefo9ekTMYrc0ZCzPnZjixOxxXoa0jq8iFQu7m6ckKvtmumi4jqQVKA36GDkcyBRQNHUY" alt="">
+    <h4>adidas XLG Runner Deluxe White Black WHITE / UK 6 Sneaker</h4>
+    <p>Size-6,7,8,9,10,11</p>
+    <div class="price">₹23999</div> 
+<a href="#" class="btn">Buy Now</a> 
+</div> 
+<div class="product-card"> 
+    <img src="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQQl-bSbHc1dUj6-R5Swy9GPnfTYfC_jEhUVQpMaYMU1TyW9N0wX87UdbN-1WnMR7j9WdmavOF02mGNSwbnxDxWJDkQww9nb4VI6s_e2q_6_iYsJ-YdlXC-" alt="">
+    <h4>adidas Samba OG Putty Grey Maroon GREY / UK 6.5 Sneaker</h4>
+    <p>Size-6,7,8,9,10,11</p>
+    <div class="price">₹12999</div> 
+<a href="#" class="btn">Buy Now</a> 
+</div> 
+<div class="product-card"> 
+    <img src="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcR3SkCXT5yoH-3y6VJTcSwKbu1sEAs9DbmX6L0qk2Ppagju-MfDgId44aC6vDOfH4ELcma_WeESdCxkUzM_VDlKJmQkmsuB" alt="">
+    <h4>Adidas Men's X_PLR Path Shoes</h4>
+    <p>Size-6,7,8,9,10,11</p>
+    <div class="price">₹45000</div> 
+<a href="#" class="btn">Buy Now</a> 
+</div> 
+<div class="product-card"> 
+    <img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcSUzHJp-oEc0vziZuscsoqi4yYHkCSf28TDRo9k_d6VJYzsIaJLWXYP4Qpq2divWzbW3-hxTup-Mg3ALB3cXmpeL14SMx_LN1DuydIuEipzJDSAJ07E8yDGBw" alt="">
+    <h4>Adidas Men's Zero Halo Training Shoes</h4>
+    <p>Size-6,7,8,9,10,11</p>
+    <div class="price">₹139999</div> 
+<a href="#" class="btn">Buy Now</a> 
+</div> 
+<div class="product-card">
+    <img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcTS5tbJhOXaYvlslFkTDXdQykOdCqEOb_D3KiOYnywtYvZTHiQghL0dWvJ2Xufrpzu96c2H7HNGnD8XsZY2XfHp6pE6KqjBz4Tzlph-xcnFBiKK1KgmoxwJ" alt="">
+    <h4>adidas Tokyo Black White BLACK / UK 3 Sneaker</h4>
+    <p>Size-6,7,8,9,10,11</p>
+    <div class="price">₹23959</div> 
+<a href="#" class="btn">Buy Now</a> 
+</div> 
+<div class="product-card"> 
+    <img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcR7Q0_9eBArtMRGQAVqHLOxqTiFXJqyXiT2guN-ciY0uWNMsyfgHvTmj7rN5x4dIhBQYWMlK5E2e6EN7TwGXcSEFFB4s37298qBiTcDd7Nam2wXnlFWSuZW" alt="">
+    <h4>Adidas Men's Basic Run-Wave Running Shoes</h4>
+    <p>Size-6,7,8,9,10,11</p>
+    <div class="price">₹56550</div> 
+<a href="#" class="btn">Buy Now</a> 
+</div> 
+<div class="product-card"> 
+    <img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSNoBQbExrI9QghbtRMPyhHM_iI89LzqAQP4AGheYkxn8R9UNJO2DfXVTtgMPXjojg3cS8h8u6thRl65r25VcJm0la1g3lm2grV76VM5CaYDE6NzS2peI840g" alt="">
+    <h4>ADIDAS Pureboost 5 Running Shoes For Men (White, 6)</h4>
+    <p>Size-6,7,8,9,10,11</p>
+    <div class="price">₹8999</div> 
+<a href="#" class="btn">Buy Now</a> 
+</div> 
+<div class="product-card"> 
+    <img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcRcQGnNs_ATl2nJVPwxKJqOo1XU6G2Q1PYfx_rVzWt90jw2E8o_rTl2A_YJ6xaXReo_S9yFBA6_7JG2us293OIYJIVeElNkpqoisRMI2Fgi0DU3stIYX0bKyA" alt="">
+    <h4>Men adidas Originals Samba XLG Sneakers</h4>
+    <p>Size-6,7,8,9,10,11</p>
+    <div class="price">₹11999</div> 
+<a href="#" class="btn">Buy Now</a> 
+</div> 
+<div class="product-card"> 
+    <img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSp8D8vgMlgBUK1K9JFy4SbxuTcgVR10q96G9UD_kFXLGHUm2imQKJjwaoFPEJ8CL3WnBYSyD6m4PHn7qVvQGLwitUHzsmimoVAzfX-29cZ-JEH3Pt_B40mgE8" alt="">
+    <h4>adidas Originals Superstar</h4>
+    <p>Size-6,7,8,9,10,11</p>
+    <div class="price">₹5999</div> 
+<a href="#" class="btn">Buy Now</a> 
+</div> 
+<div class="product-card"> 
+    <img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcR3O4kQ88PGnWmanKfUBTVQ_IIL7zz09BKeoobolfUbS1sv7RTq1TmiIwQ_0XVYavP6slFyNYaTC6Kys4FNoft5PXnxgAdRWWYFL5mMZzCbh13GXeU7cHoqJA" alt="">
+    <h4>ADIDAS Pureboost 5 Running Shoes For Men (White, 6)</h4>
+    <p>Size-6,7,8,9,10,11</p>
+    <div class="price">₹9999</div> 
+<a href="#" class="btn">Buy Now</a> 
+</div> 
+<div class="product-card"> 
+    <img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcSUzHJp-oEc0vziZuscsoqi4yYHkCSf28TDRo9k_d6VJYzsIaJLWXYP4Qpq2divWzbW3-hxTup-Mg3ALB3cXmpeL14SMx_LN1DuydIuEipzJDSAJ07E8yDGBw" alt="">
+    <h4>Adidas Men's Zero Halo Training Shoes</h4>
+    <p>Size-6,7,8,9,10,11</p>
+    <div class="price">₹5999</div> 
+<a href="#" class="btn">Buy Now</a> 
+</div> 
+<div class="product-card"> 
+    <img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcT_Uj5b_4DA6p4_2Wbe12oUiV6pbgByfA2dzjorfxcR_7zB4lkCZEHOHxTPxCmLagHQQfELiP7NG2khz9YS6pgJJLQe7Hiq0mOCYEq1dy4pZhpfK41r6TubFA" alt="">
+    <h4>Adidas Men's X_PLR Path Shoes</h4>
+    <p>Size-6,7,8,9,10,11</p>
+    <div class="price">₹5899</div> 
+<a href="#" class="btn">Buy Now</a> 
+</div> 
+<div class="product-card"> 
+    <img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSHMNFg6sWLI00_to8whx5RHgIyYkJWT280WqGPmdFuc9RkTqu-O3oiONtueyWit_ZvRnjDxQm8Ab1Mgo7qemY8G5LUwqhc-CzbsLq-xonASAc2bwkCnwLs" alt="">
+    <h4>adidas Men Trainers Lite Racer 3.0 Shoes</h4>
+    <p>Size-6,7,8,9,10,11</p>
+    <div class="price">₹11999</div> 
+<a href="#" class="btn">Buy Now</a> 
+</div> 
+<div class="product-card"> 
+    <img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcS3aAiUbTlggTYiu6JWJi6FxKWYjKkRogIZim3ehS_z4IQicSUAE3autsnhIHvjKYEjv_A6gVmR-XhUB6aBvcL-mrm4O1oKFUQ3sfL9ZcneCXAyjaxDehY2ggg" alt="">
+    <h4>adidas XLG Runner Deluxe Gold Metallic Red</h4>
+    <p>Size-6,7,8,9,10,11</p>
+    <div class="price">₹15999</div> 
+<a href="#" class="btn">Buy Now</a> 
+</div> 
+</div>
+   </body>
+   </html>
